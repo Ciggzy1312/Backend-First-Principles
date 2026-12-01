@@ -1,0 +1,22 @@
+{
+  "name": "virtual-waiting-queue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --no-emit",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx tsx watch index.ts",
+    "check-queue": "npx tsx examples/queue-in-redis.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "ioredis": "^6.1.0"
+  }
+}
