@@ -18,5 +18,8 @@ cli:
 step1: up
 	npm run step1
 
+step2: up
+	npm run step2
+
 typecheck:
 	npm run typecheck
