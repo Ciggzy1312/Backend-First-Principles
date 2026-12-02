@@ -8,7 +8,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "npx tsx watch index.ts",
     "step1": "npx tsx examples/queue-in-redis.ts",
-    "step2": "npx tsx examples/race.ts"
+    "step2": "npx tsx examples/race.ts",
+    "step3": "npx tsx examples/token.ts"
   },
   "keywords": [],
   "author": "",
