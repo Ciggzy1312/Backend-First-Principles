@@ -10,16 +10,19 @@
     "step1": "npx tsx examples/queue-in-redis.ts",
     "step2": "npx tsx examples/race.ts",
     "step3": "npx tsx examples/token.ts",
-    "step4": "npx tsx examples/waiting-room.ts"
+    "step4": "npx tsx examples/waiting-room.ts",
+    "step5": "npx tsc examples/express-app.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.11"
   },
   "dependencies": {
+    "express": "^5.3.0",
     "ioredis": "^6.1.0"
   }
 }

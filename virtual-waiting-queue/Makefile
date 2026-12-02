@@ -21,5 +21,14 @@ step1: up
 step2: up
 	npm run step2
 
+step3: up
+	npm run step3
+
+step4: up
+	npm run step4
+
+step5: up
+	npm run step5
+
 typecheck:
 	npm run typecheck
