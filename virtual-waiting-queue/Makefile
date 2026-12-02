@@ -30,5 +30,11 @@ step4: up
 step5: up
 	npm run step5
 
+step6: up
+	npm run step6
+
+step6-ungated: up
+	npm run step6 -- --no-gate
+
 typecheck:
 	npm run typecheck

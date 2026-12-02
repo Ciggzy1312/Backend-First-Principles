@@ -11,7 +11,8 @@
     "step2": "npx tsx examples/race.ts",
     "step3": "npx tsx examples/token.ts",
     "step4": "npx tsx examples/waiting-room.ts",
-    "step5": "npx tsc examples/express-app.ts"
+    "step5": "npx tsc examples/express-app.ts",
+    "step6": "npx tsx examples/run.ts"
   },
   "keywords": [],
   "author": "",
